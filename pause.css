@@ -1,0 +1,114 @@
+:root {
+  --font-family-var: "Roboto-Bold", Helvetica, sans-serif;
+  --blur-var: 10px;
+  --font-size-var: 200px;
+  --background-color-var: rgba(0, 255, 175, 0.5);
+}
+
+@font-face {
+  font-family: var(--font-family-var);
+  src: local("/Roboto/Roboto-Bold.woff2") url("/Roboto/Roboto-Bold.woff2")
+    format("woff2");
+  font-weight: normal, bold;
+  font-style: normal;
+  font-display: swap;
+  font-variant: normal;
+}
+
+* {
+  font-family: var(--font-family-var);
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family-var);
+  background: rgba(0, 0, 0, 0);
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden hidden;
+  margin: 0;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+.main-container {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.blur-container {
+  background: var(--background-color-var);
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(var(--blur-var));
+  border: 1px solid rgba(0, 0, 0, 0);
+  transform: scale(1.5);
+  transform-origin: center;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.title-txt-container {
+  background: transparent;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: 1px solid rgba(0, 0, 0, 0);
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.title-txt {
+  background: transparent;
+  filter: drop-shadow(1px 1px 2px rgba(0, 255, 255, 0.9));
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: 1px solid rgba(0, 0, 0, 0);
+  text-align: center;
+  font-size: var(--font-size-var);
+  color: rgb(255, 255, 255);
+  text-shadow: 1px 1px 2px rgba(255, 105, 180, 0.9);
+  text-decoration: none;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+  pointer-events: none;
+}
